@@ -1,0 +1,4 @@
+{
+    "command": "npm install && npx tsc --noEmit && npm test -- --ci",
+    "working_directory": "/tmp/kavia/workspace/code-generation/responsive-tic-tac-toe-5522-5531/tic_atc_toe_frontend"
+}
